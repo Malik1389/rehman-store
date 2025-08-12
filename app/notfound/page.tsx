@@ -1,0 +1,103 @@
+import Link from 'next/link'
+import React from 'react'
+
+const page = () => {
+  return (
+    <div>
+   <div className="h-[50px]  sm:bg-black">
+           <div className="flex justify-between items-center text-white font-sans">
+            <p className="mt-[15px] ml-[360px] text-[14px]">Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</p>
+            <p className="mt-[15px] ml-[-200px] text-[14px] font-bold underline"> ShopNow</p>
+            <p className="mt-[15px] mr-[-200px] text-[14px]">English</p>
+            <img src="Vector.png" alt="Language Icon" className="mt-[16px] mr-[110px]"/>
+
+        </div>
+    </div>
+    <div className=" flex sm:flex-row  sm:justify-between flex-col sm:mt-[40px]">
+        <div>
+            <p className="font-bold font-sans text-[24px] ml-[145px] mr-auto sm:ml-[150px] mt-[13px]">Exclusive</p>
+        </div>
+        <div className="flex md:flex-row justify-center items-center gap-[40px] font-sans mt-[10px] md:[200px] flex-col">
+            <Link href="/">
+            <p className=" mr-auto sm:mr-0 md:ml-0 transition duration-[0.4s] opacity-[0px] hover:scale-[1.0] hover:opacity-[1px] hover:underline">Home</p></Link>
+            <Link href="cantact">
+            <p className=" sm:ml-0 transition duration-[0.4s] opacity-[0px] hover:scale-[1.0] hover:opacity-[1px] hover:underline">Contact</p></Link>
+            <Link href="About">
+            <p className="sm:ml-0 transition duration-[0.4s] opacity-[0px] hover:scale-[1.0] hover:opacity-[1px] hover:underline">About</p></Link>
+            <Link href="signup">
+            <p className="sm:ml-0 transition duration-[0.4s] opacity-[0px] hover:scale-[1.0] hover:opacity-[1px] hover:underline">Sign Up</p></Link>
+            <Link href="Login">
+            <p className=" sm:ml-0 transition duration-[0.4s] opacity-[0px] hover:scale-[1.0] hover:opacity-[1px] hover:underline">Login</p></Link>
+        </div>
+         <div className="flex gap-[25px]">
+        <input className=" sm:w-[243px] h-[38px] font-sans bg-[#F5F5F5] ml-[100px] md:ml-0 border-none mt-[10px]" type="text" placeholder="     What are you looking for?"/>
+           
+            <img src="wow.png" alt="icon" className="h-[20px] mt-[19px] w-[20px] ml-[-20px] mr-[80px] sm:ml-[-53px]"/>
+        </div>
+    </div>
+    <div className=" sm:border md:border-[#00000021] mt-[20px]"></div>
+       <div className="flex gap-[15px] font-[Arial,Helvetica,sans-serif] mt-[100px] ml-[130px]">
+        <Link href="/">
+        <p className="text-[rgba(0,0,0,0.297)]">Home</p></Link>
+        <p>/</p>
+        <p>Cantact</p>
+     </div>
+     <div className="flex flex-col gap-[40px] justify-center items-center mt-[30px]">
+     <div className="text-[40px] sm:text-[80px] font-[Arial,Helvetica,sans-serif]">404 Not found</div>
+     <p className="font-[Arial,Helvetica,sans-serif]">Your visited page not found. You may go home page.</p>
+     <Link href="/">
+     <button className="w-[250px] h-[45px] bg-[#DB4444] text-white rounded-[5px] border-none">Back to Home Page</button></Link>
+     </div>
+     <div className="flex flex-col  sm:flex-row text-white bg-black  sm:h-[350px] gap-[30px] sm:gap-[80px] mt-[150px]">
+        <div className=" flex flex-col gap-[20px] mt-[40px] ml-[80px] sm:ml-[80px] font-[Arial,Helvetica,sans-serif]">
+            <p className="font-bold">Exclusive</p>
+            <p>Subscribe</p>
+            <p>Get 10% off your first order</p>
+            <input className="w-[170px] h-[40px] text-[rgb(99,99,99)] bg-black border border-white rounded-[5px]" type="email" placeholder="  Enter your email"/>
+        </div>
+        <div className="ml-[80px] sm:ml-0 flex flex-col mt-[18px] font-[Arial,Helvetica,sans-serif]">
+            <p className="font-bold mt-[20px]">Support</p>
+            <p className="mt-[20px]">111 Bijoy sarani, Dhaka,</p>
+            <p className="mt-[5px]"> DH 1515, Bangladesh.</p>
+            <p className="mt-[20px]">exclusive@gmail.com</p>
+            <p className="mt-[20px]">+88015-88888-9999</p>
+        </div>
+        <div className="ml-[80px] sm:ml-0  flex flex-col gap-[20px] mt-[34px] font-[Arial,Helvetica,sans-serif]">
+            <p className="font-bold">Account</p>
+            <p>My Account</p>
+            <p>Login / Register</p>
+            <p>Cart</p>
+            <p>Wishlist</p>
+            <p>Shop</p>
+        </div>
+        <div className="ml-[80px] sm:ml-0  flex flex-col gap-[20px] mt-[33px] font-[Arial,Helvetica,sans-serif]">
+            <p className="font-bold">Quick Link</p>
+            <p>Privacy Policy</p>
+            <p>Terms Of Use</p>
+            <p>FAQ</p>
+            <p>Contact</p>
+        </div>
+         <div className="ml-[80px] sm:ml-0  flex flex-col mt-[30px] gap-[15px] font-[Arial,Helvetica,sans-serif]">
+        <p className="font-[Arial,Helvetica,sans-serif]">Download App</p>
+        <p className="text-[rgba(128,128,128,0.505)]">Save $3 with App New User Only</p>
+           <div className="flex gap-[5px]">
+            <img className="w-[80px] h-[80px]" src="Qr Code.png" alt="qr Code"/>
+            <div className="flex flex-col">
+            <img className="w-[110px] h-[40px]" src="GooglePlay.png" alt=" GooglePlay"/>
+            <img className="w-[110px] h-[40px]" src="AppStore.png" alt="AppStore"/></div></div>
+        <div className="flex gap-[15px]">
+        <img className="w-[24px] h-[24px]" src="Icon-Facebook.png" alt="icon"/>
+        <img className="w-[24px] h-[24px]" src="icon-instagram2.png" alt="icon"/>
+        <img className="w-[24px] h-[24px]" src="Icon-Twitter1.png" alt="icon"/>
+        <img className="w-[24px] h-[24px]" src="Icon-Linkedin3.png" alt="icon"/>
+        </div>
+         </div>
+          </div>
+         <div className="flex justify-center items-center bg-black h-[50px]">
+            <img className="w-[200px] sm:w-[337px] h-[24px]" src="Frame 67.png" alt="Frame"/>
+         </div>
+    </div>
+  )
+}
+
+export default page
